@@ -1,5 +1,4 @@
 ---
-title: Ryan Punt
 ---
 
 ### Summary
