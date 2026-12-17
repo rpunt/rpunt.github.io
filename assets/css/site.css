@@ -1,0 +1,24 @@
+.navbar-blue {
+  background: #003878;
+  color: #fff;
+  border-bottom: 3px solid #0fa1e0;
+}
+
+.navbar-blue .navbar-nav > a {
+  color: #fff;
+  font-weight: bolder;
+}
+
+.navbar-blue .navbar-brand {
+  color: #fff;
+}
+
+.navbar-toggler {
+  background: #fff;
+}
+
+@media print {
+  .navbar {
+    display: none !important;
+  }
+}
