@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Blog
+description: Posts on infrastructure, networking, and homelab topics by Ryan Punt.
 ---
 
 <div class="posts">

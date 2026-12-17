@@ -1,6 +1,7 @@
 ---
 title: Create a DNS record on a Unifi Security Gateway
 layout: post
+description: Create local DNS records on a UniFi Security Gateway with DNSMasq, and make them persist across controller reloads.
 ---
 
 {{ layout.title }}

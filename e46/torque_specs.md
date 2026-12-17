@@ -1,6 +1,7 @@
 ---
 layout: e46
 title: e46 Torque Specs
+description: Torque specifications for common BMW e46 fasteners and components.
 ---
 
 ## e46 Torque Specs
