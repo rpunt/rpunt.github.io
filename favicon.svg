@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ryan Punt">
+  <rect width="64" height="64" rx="12" fill="#003878"/>
+  <rect y="56" width="64" height="8" rx="4" fill="#0fa1e0"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" fill="#ffffff">RP</text>
+</svg>
