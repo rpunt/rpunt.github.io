@@ -28,6 +28,54 @@
   background: #fff;
 }
 
+/* ---- Site footer -------------------------------------------------- */
+.site-footer {
+  background: #003878;
+  color: #fff;
+  border-top: 3px solid #0fa1e0;
+  margin-top: 3rem;
+  padding: 1.25rem 1rem;
+}
+
+.site-footer-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+  text-decoration-color: #0fa1e0;
+  text-underline-offset: 3px;
+}
+
+.site-footer-copy {
+  margin: 0;
+  color: #bcd6ee;
+  font-size: 0.9rem;
+}
+
+@media print {
+  .site-footer {
+    display: none !important;
+  }
+}
+
 /* ---- Content tables (e.g. e46 torque specs) ---------------------- */
 /* Markdown tables render as a bare <table> with no Bootstrap classes,
    so style them here for readability. */

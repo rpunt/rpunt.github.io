@@ -1,0 +1,90 @@
+{% assign r = site.data.resume %}
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body>
+
+{% include navbar.html %}
+
+<main class="resume">
+
+  <header class="resume-header">
+    <h1 class="resume-name">{{ r.name }}</h1>
+    <p class="resume-title">{{ r.title }}</p>
+    <ul class="resume-contact">
+      <li><a href="mailto:ryan@mirum.org?Subject=Contact%20from%20mirum.org"><i class="bi bi-envelope-fill" aria-hidden="true"></i> ryan@mirum.org</a></li>
+      <li><a href="https://github.com/rpunt"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rpunt"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+      <li><a rel="me" href="https://hachyderm.io/@rpunt"><i class="bi bi-mastodon" aria-hidden="true"></i> Mastodon</a></li>
+    </ul>
+  </header>
+
+  <div class="resume-body">
+
+    <aside class="resume-sidebar">
+      <section class="resume-section">
+        <h2>Summary</h2>
+        <p>{{ r.summary }}</p>
+        <ul class="resume-strengths">
+          {% for s in r.strengths %}<li>{{ s }}</li>{% endfor %}
+        </ul>
+      </section>
+
+      <section class="resume-section">
+        <h2>Technical Skills</h2>
+        {% for group in r.skills %}
+        <div class="skill-group">
+          <h3>{{ group.category }}</h3>
+          <ul class="tags">
+            {% for item in group.items %}<li class="tag">{{ item }}</li>{% endfor %}
+          </ul>
+        </div>
+        {% endfor %}
+      </section>
+
+      <section class="resume-section">
+        <h2>Certifications</h2>
+        <ul class="resume-certs">
+          {% for c in r.certifications %}<li>{{ c }}</li>{% endfor %}
+        </ul>
+      </section>
+    </aside>
+
+    <section class="resume-main resume-section">
+      <h2>Professional Experience</h2>
+      {% for job in r.experience %}
+      <article class="job">
+        <div class="job-head">
+          <div class="job-id">
+            <h3 class="job-company">{{ job.company }}</h3>
+            <p class="job-position">{{ job.position }}</p>
+          </div>
+          <div class="job-meta">
+            <span class="job-dates">{{ job.duration }}</span>
+            {% if job.location %}<span class="job-location">{{ job.location }}</span>{% endif %}
+          </div>
+        </div>
+
+        {% if job.summary %}<p class="job-summary">{{ job.summary }}</p>{% endif %}
+
+        {% if job.highlights %}
+        <ul class="job-highlights">
+          {% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if job.technologies %}
+        <ul class="tags job-tech">
+          {% for t in job.technologies %}<li class="tag tag-muted">{{ t }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </section>
+
+  </div>
+</main>
+
+{% include scripts.html %}
+</body>
+</html>

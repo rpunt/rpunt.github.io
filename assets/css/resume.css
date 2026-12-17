@@ -1,0 +1,218 @@
+/* Resume page (home) — rendered by _layouts/resume.html.
+   Brand palette: #003878 navy, #0fa1e0 accent. */
+
+:root {
+  --resume-navy: #003878;
+  --resume-accent: #0fa1e0;
+  --resume-ink: #1f2733;
+  --resume-muted: #5b6676;
+  --resume-rule: #e6e9ee;
+}
+
+.resume {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+  color: var(--resume-ink);
+  line-height: 1.55;
+  font-size: 1rem;
+}
+
+/* ---- Header -------------------------------------------------------- */
+.resume-header {
+  background: var(--resume-navy);
+  color: #fff;
+  border-bottom: 4px solid var(--resume-accent);
+  border-radius: 10px;
+  padding: 1.75rem 2rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.resume-name {
+  margin: 0;
+  font-size: 2.15rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.resume-title {
+  margin: 0.25rem 0 1.1rem;
+  color: #bcd6ee;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.resume-contact {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-size: 0.95rem;
+}
+.resume-contact a {
+  color: #fff;
+  text-decoration: none;
+}
+.resume-contact a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--resume-accent);
+  text-underline-offset: 3px;
+}
+.resume-contact .bi {
+  color: var(--resume-accent);
+  margin-right: 0.15rem;
+}
+
+/* ---- Two-column body ---------------------------------------------- */
+.resume-body {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2.75rem;
+  align-items: start;
+}
+
+.resume-section h2 {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--resume-navy);
+  border-bottom: 2px solid var(--resume-accent);
+  padding-bottom: 0.3rem;
+  margin: 0 0 1rem;
+}
+
+/* ---- Sidebar ------------------------------------------------------- */
+.resume-sidebar .resume-section { margin-bottom: 1.9rem; }
+.resume-sidebar p { margin: 0 0 0.75rem; }
+
+.resume-strengths,
+.resume-certs {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.resume-strengths li,
+.resume-certs li { margin-bottom: 0.4rem; }
+
+.skill-group { margin-bottom: 1rem; }
+.skill-group:last-child { margin-bottom: 0; }
+.skill-group h3 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--resume-muted);
+  margin: 0 0 0.4rem;
+}
+
+/* ---- Tag pills ----------------------------------------------------- */
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.tag {
+  display: inline-block;
+  background: #eaf1f9;
+  color: var(--resume-navy);
+  border: 1px solid #cfe0f2;
+  border-radius: 999px;
+  padding: 0.14rem 0.6rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+.tag-muted {
+  background: #f3f5f8;
+  color: #44506a;
+  border-color: #dde3ec;
+}
+
+/* ---- Experience --------------------------------------------------- */
+.job {
+  padding: 1.1rem 0 1.3rem;
+  border-bottom: 1px solid var(--resume-rule);
+}
+.job:last-child { border-bottom: none; padding-bottom: 0; }
+
+.job-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.job-company {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--resume-navy);
+}
+.job-position {
+  margin: 0.1rem 0 0;
+  font-weight: 600;
+}
+.job-meta {
+  text-align: right;
+  font-size: 0.85rem;
+  color: var(--resume-muted);
+  line-height: 1.4;
+}
+.job-dates {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+}
+.job-summary { margin: 0.65rem 0 0; }
+.job-highlights {
+  margin: 0.65rem 0 0;
+  padding-left: 1.1rem;
+}
+.job-highlights li { margin-bottom: 0.4rem; }
+.job-tech { margin-top: 0.8rem; }
+
+/* ---- Narrow screens ----------------------------------------------- */
+@media (max-width: 820px) {
+  .resume-body {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .resume-name { font-size: 1.8rem; }
+  .job-head { flex-direction: column; }
+  .job-meta { text-align: left; }
+}
+
+/* ---- Print / PDF -------------------------------------------------- */
+@media print {
+  .resume {
+    max-width: none;
+    padding: 0;
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+  .resume-header {
+    border-radius: 0;
+    margin: 0 0 1rem;
+    padding: 1rem 1.25rem;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .resume-body {
+    display: block;
+  }
+  .resume-sidebar { margin-bottom: 1rem; }
+  .resume-sidebar .resume-section { margin-bottom: 1rem; }
+  .tag {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .resume-section,
+  .skill-group,
+  .job {
+    break-inside: avoid;
+  }
+  .resume-contact a,
+  .job a { text-decoration: none; }
+}
