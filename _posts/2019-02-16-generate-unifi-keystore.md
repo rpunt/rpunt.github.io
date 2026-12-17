@@ -1,6 +1,7 @@
 ---
 title: Generate a replacement keystore for a Unifi Controller
 layout: post
+description: How to generate a replacement SSL keystore for a UniFi Controller, with a ready-to-use script.
 ---
 
 {{ layout.title }}

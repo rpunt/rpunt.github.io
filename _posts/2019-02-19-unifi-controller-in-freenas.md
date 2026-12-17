@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Installing a Unifi Controller in a Jail on FreeNAS
+description: Install and run a UniFi Controller inside a FreeNAS jail, including VNET setup and the required packages.
 ---
 
 Create a jail and enable VNET:
