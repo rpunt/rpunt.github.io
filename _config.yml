@@ -2,8 +2,26 @@
 strict_front_matter: true
 permalink: /blog/:categories/:year/:month/:day/:title.html
 repository: rpunt/rpunt.github.io
+title: Ryan Punt
+description: "Infrastructure engineer: Linux, automation, and distributed databases (CockroachDB)."
 author: Ryan Punt
+lang: en
 google_analytics: G-6N84X0RZC6
+
+social:
+  name: Ryan Punt
+  links:
+    - https://github.com/rpunt
+    - https://www.linkedin.com/in/rpunt
+    - https://hachyderm.io/@rpunt
+
+### Plugins ###
+# All three are bundled in the github-pages gem and on its allowlist,
+# so they work under both the custom Actions build and classic Pages.
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
 
 ### Build settings ###
 

@@ -1,4 +1,5 @@
 ---
+title: Boat interior dimensions
 ---
 
 ### Boat interior pictures

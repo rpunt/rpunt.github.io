@@ -1,5 +1,6 @@
 ---
 layout: post
+title: Blog
 ---
 
 <div class="posts">

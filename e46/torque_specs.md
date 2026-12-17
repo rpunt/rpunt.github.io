@@ -1,5 +1,6 @@
 ---
 layout: e46
+title: e46 Torque Specs
 ---
 
 ## e46 Torque Specs

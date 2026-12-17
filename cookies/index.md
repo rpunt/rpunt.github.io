@@ -1,5 +1,6 @@
 ---
 layout: cookies
+title: Girl Scout Cookie Inventory
 ---
 
 | Description              |  Inventory |
