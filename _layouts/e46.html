@@ -6,19 +6,21 @@
 
 {% include e46_navbar.html %}
 
-<div class="row">
-  <div class="col-lg-2 col-md-2 col-sm-2"></div>
-  <div class="col-lg-8 col-md-8 col-sm-8 content-body">
-    <div class="row">
-      <div class="hidden-xs">
-        <h2>e46 Information</h2>
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-lg-2 col-md-2 col-sm-2"></div>
+    <div class="col-lg-8 col-md-8 col-sm-8 content-body">
+      <div class="row">
+        <div class="d-none d-sm-block">
+          <h2>e46 Information</h2>
+        </div>
       </div>
+
+      {{ content }}
+
     </div>
-
-    {{ content }}
-
+    <div class="col-lg-2 col-md-2 col-sm-2"></div>
   </div>
-  <div class="col-lg-2 col-md-2 col-sm-2"></div>
 </div>
 {% include scripts.html %}
 </body>

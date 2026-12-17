@@ -6,23 +6,20 @@
 
 {% include navbar.html %}
 
-<div class="row">
-  <div class="col-lg-3 col-md-3 col-sm-3"></div>
-  <div class="col-lg-6 col-md-6 col-sm-6 content-body">
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-lg-3 col-md-3 col-sm-3"></div>
+    <div class="col-lg-6 col-md-6 col-sm-6 content-body">
 
-    <div class="post">
-      <h3 class="post-title">{{ page.title }}</h3>
-      <!-- <span class="post-date">{ { page.date } }</span> -->
+      <div class="post">
+        <h3 class="post-title">{{ page.title }}</h3>
 
-      {%- if page.video -%}
-      {%- include video.html -%}
-      {%- endif -%}
+        {{ content }}
+      </div>
 
-      {{ content }}
     </div>
-
+    <div class="col-lg-3 col-md-3 col-sm-3"></div>
   </div>
-  <div class="col-lg-3 col-md-3 col-sm-3"></div>
 </div>
 {% include scripts.html %}
 </body>
