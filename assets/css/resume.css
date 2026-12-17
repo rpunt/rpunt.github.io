@@ -60,6 +60,10 @@
   text-decoration-color: var(--resume-accent);
   text-underline-offset: 3px;
 }
+.resume-contact a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
 .resume-contact .bi {
   color: var(--resume-accent);
   margin-right: 0.15rem;

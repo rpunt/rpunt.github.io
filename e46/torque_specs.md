@@ -4,9 +4,7 @@ title: e46 Torque Specs
 description: Torque specifications for common BMW e46 fasteners and components.
 ---
 
-## e46 Torque Specs
-
-### Engine/Transmission/Drivetrain
+## Engine/Transmission/Drivetrain
 
 | Description                                                                             | FootPounds | NewtonMeters |
 | --------------------------------------------------------------------------------------- | ---------: | -----------: |
@@ -65,7 +63,7 @@ description: Torque specifications for common BMW e46 fasteners and components.
 | M8 Nuts                                                                                 |         16 |           22 |
 | DISA Screws                                                                             |          7 |           10 |
 
-### Suspension & Braking
+## Suspension & Braking
 
 | Description                                                                             | FootPounds | NewtonMeters |
 | --------------------------------------------------------------------------------        | ---------: | -----------: |
@@ -98,7 +96,7 @@ description: Torque specifications for common BMW e46 fasteners and components.
 | Front Strut to Steering Knuckle — Pinch Bolt, 1 bolt (non-M, replace-once)              |         60 |           81 |
 | Front Strut to Steering Knuckle — 3-bolt knuckle (M3 / M-style)                         |         79 |          107 |
 
-### Driveshaft
+## Driveshaft
 
 | Description                                                                             | FootPounds | NewtonMeters |
 | -----------------------                                                                 | ---------: | -----------: |

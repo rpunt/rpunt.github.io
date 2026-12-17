@@ -4,26 +4,24 @@
 {% include head.html %}
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 {% include navbar.html %}
 
-<div class="container-fluid">
+<main class="container-fluid" id="main">
   <div class="row">
     <div class="col-lg-2 col-md-2 col-sm-2"></div>
     <div class="col-lg-8 col-md-8 col-sm-8 content-body">
-      <div class="row">
-        <div class="d-none d-sm-block">
-          <h2>Ryan L. Punt</h2>
-        </div>
-      </div>
+
+      {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
 
       {{ content }}
 
     </div>
     <div class="col-lg-2 col-md-2 col-sm-2"></div>
   </div>
-</div>
+</main>
 {% include footer.html %}
 {% include scripts.html %}
 </body>
 </html>
-
