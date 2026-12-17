@@ -28,6 +28,50 @@
   background: #fff;
 }
 
+/* ---- Content tables (e.g. e46 torque specs) ---------------------- */
+/* Markdown tables render as a bare <table> with no Bootstrap classes,
+   so style them here for readability. */
+.content-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+}
+
+.content-body th,
+.content-body td {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #cfd8e3;
+  text-align: left;
+  vertical-align: top;
+}
+
+.content-body thead th {
+  background: #003878;
+  color: #fff;
+  border-color: #003878;
+}
+
+/* Right-align and keep the numeric value columns on one line. */
+.content-body th:not(:first-child),
+.content-body td:not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Row-tracking highlight on hover. */
+.content-body tbody tr:hover td {
+  background: #eef3fa;
+}
+
+/* Section sub-header rows: a bold label with no values. Shade the whole
+   row and give it a heavy top rule so each group stands apart. */
+.content-body tbody tr:has(td strong) td {
+  background: #dce5f3;
+  border-top: 2px solid #003878;
+  font-weight: 700;
+  color: #003878;
+}
+
 @media print {
   .navbar {
     display: none !important;
