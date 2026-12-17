@@ -1,16 +1,27 @@
 .navbar-blue {
+  /* Drive all navbar link states through Bootstrap 5's own variables so
+     white text wins for normal, hover, and active without specificity
+     battles against Bootstrap's defaults. */
+  --bs-navbar-color: #fff;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: #fff;
   background: #003878;
-  color: #fff;
   border-bottom: 3px solid #0fa1e0;
 }
 
-.navbar-blue .navbar-nav > a {
-  color: #fff;
+.navbar-blue .navbar-nav .nav-link {
   font-weight: bolder;
 }
 
-.navbar-blue .navbar-brand {
-  color: #fff;
+/* Mark the current page with an accent underline rather than a color
+   change, keeping the text at full contrast on the dark bar. */
+.navbar-blue .navbar-nav .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: #0fa1e0;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
 }
 
 .navbar-toggler {
