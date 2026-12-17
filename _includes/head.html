@@ -1,6 +1,6 @@
 <head>
 {% include head-google-analytics.html %}
-<title>{{ page.title | default: site.author }}</title>
+<title>{% if page.url == "/" %}{{ site.author }}{% else %}{{ page.title | default: site.author }}{% endif %}</title>
 <meta name="description" content="Infrastructure engineer: Linux, automation, distributed databases (CockroachDB).">
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
