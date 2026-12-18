@@ -1,3 +1,26 @@
+/* Skip-to-content link: off-screen until focused. */
+.skip-link {
+  position: absolute;
+  left: 0;
+  top: -3rem;
+  z-index: 1080;
+  background: #003878;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-bottom-right-radius: 6px;
+  transition: top 0.15s ease-in;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* Visible keyboard focus on the dark (navy) surfaces. */
+.navbar-blue .nav-link:focus-visible,
+.site-footer a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
 .navbar-blue {
   /* Drive all navbar link states through Bootstrap 5's own variables so
      white text wins for normal, hover, and active without specificity
